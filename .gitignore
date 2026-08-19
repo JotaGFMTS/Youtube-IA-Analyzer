@@ -1,0 +1,13 @@
+# Arquivos de Segurança e Senhas
+.env
+
+# Pastas de Ambiente Virtual
+venv/
+env/
+
+# Arquivos temporários do Python e Mídias Baixadas
+__pycache__/
+*.mp4
+*.mp3
+*.m4a
+*.wav
